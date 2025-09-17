@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Partidas Rankeadas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🏆 Calculadora Rankeadas</h1>
+        
+        <div class="input-group">
+            <label for="vitorias">🎯 Número de Vitórias:</label>
+            <input type="number" id="vitorias" min="0" placeholder="Digite o número de vitórias">
+        </div>
+        
+        <div class="input-group">
+            <label for="derrotas">💀 Número de Derrotas:</label>
+            <input type="number" id="derrotas" min="0" placeholder="Digite o número de derrotas">
+        </div>
+        
+        <button class="btn-calcular" onclick="calcularRank()">⚡ Calcular Rank</button>
+        
+        <div id="resultado" class="resultado"></div>
+        
+        <div class="historico">
+            <h3>📊 Histórico de Cálculos</h3>
+            <div id="historico-lista"></div>
+            <button class="btn-limpar" onclick="limparHistorico()">🗑️ Limpar Histórico</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,170 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+    max-width: 500px;
+    width: 100%;
+    text-align: center;
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 30px;
+    font-size: 2.5em;
+    background: linear-gradient(45deg, #667eea, #764ba2);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.input-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    color: #555;
+    font-weight: bold;
+    font-size: 1.1em;
+}
+
+input[type="number"] {
+    width: 100%;
+    padding: 15px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    font-size: 1.1em;
+    transition: all 0.3s ease;
+    background: #f8f9fa;
+}
+
+input[type="number"]:focus {
+    outline: none;
+    border-color: #667eea;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.3);
+}
+
+.btn-calcular {
+    background: linear-gradient(45deg, #667eea, #764ba2);
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    font-size: 1.2em;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin: 20px 0;
+    width: 100%;
+}
+
+.btn-calcular:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(102, 126, 234, 0.4);
+}
+
+.resultado {
+    margin-top: 30px;
+    padding: 25px;
+    border-radius: 15px;
+    font-size: 1.3em;
+    font-weight: bold;
+    transition: all 0.5s ease;
+    opacity: 0;
+    transform: translateY(20px);
+}
+
+.resultado.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.nivel-ferro { 
+    background: linear-gradient(45deg, #8B4513, #A0522D); 
+    color: white; 
+}
+
+.nivel-bronze { 
+    background: linear-gradient(45deg, #CD7F32, #B8860B); 
+    color: white; 
+}
+
+.nivel-prata { 
+    background: linear-gradient(45deg, #C0C0C0, #808080); 
+    color: white; 
+}
+
+.nivel-ouro { 
+    background: linear-gradient(45deg, #FFD700, #FFA500); 
+    color: #333; 
+}
+
+.nivel-diamante { 
+    background: linear-gradient(45deg, #B9F2FF, #00BFFF); 
+    color: #333; 
+}
+
+.nivel-lendário { 
+    background: linear-gradient(45deg, #FF6347, #FF4500); 
+    color: white; 
+}
+
+.nivel-imortal { 
+    background: linear-gradient(45deg, #8A2BE2, #4B0082); 
+    color: white; 
+}
+
+.historico {
+    margin-top: 30px;
+    text-align: left;
+}
+
+.historico h3 {
+    color: #333;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.historico-item {
+    background: #f8f9fa;
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 8px;
+    border-left: 4px solid #667eea;
+    font-size: 0.9em;
+}
+
+.btn-limpar {
+    background: #dc3545;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.9em;
+    margin-top: 10px;
+}
+
+.btn-limpar:hover {
+    background: #c82333;
+}
